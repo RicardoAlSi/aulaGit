@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    max-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.jogo{
+    margin: 0 50px 0 50px;
+}
+
+h1{
+    
+    margin-bottom: 15px;
+}
+
+.square{
+    
+    height: 100px;
+    width: 100px;
+    background-color: aliceblue;
+    border: 1px solid rgb(161, 161, 255);
+    display: inline-block;
+}
+
+.o{
+    position: relative;
+}
+
+.o::after{
+    content: "\1F6E1";
+    position: absolute;
+    font-size: 50px;
+    line-height: 100px;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+
+.x{
+    position: relative;
+}
+
+.x::after{
+    content: "\2694";
+    position: absolute;
+    font-size: 50px;
+    line-height: 100px;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+
+button{
+    padding: 10px;
+    background-color: bisque;
+    border-radius: 10px;
+    border:none;
+}
+
+button:hover{
+    background-color: rgb(230, 183, 127);
+}
+
+.p1, .p2{
+    align-self: flex-start;
+    margin-top: 51px;
+    font-size: 30px;
+    height: 100%;
+}
+
+.p1 span , .p2 span{
+    display: block;
+}
